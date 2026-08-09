@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block montitre %}
+debut de mes mots: bienvenue dans ai choreography
+{% endblock %}
+{% block content %}
+<h1># computing-machine-ai-choreography</h1>
+{% for x in users | reverse %}
+ <li>{{ x["first_name"]  }}</li>
+
+{% endfor %} 
+fin de mes mots : n intelligence artificielle, la température est un paramètre de réglage qui contrôle le degré de créativité, dimprévisibilité et daléatoire lors de la génération de texte par un modèle de langage. Plus elle est basse, plus les réponses sont factuelles et prévisibles ; plus elle est haute, plus lIA devient imaginative.
+{% endblock %}
+{% block liens %}
+<a href="/">welcome</a>
+{% endblock %}
+<a href="/add_one_user"> add one user</a><a href="/add_one_choreography"> add one choreography</a><a href="/add_one_circus_choreography"> add one circus_choreography</a><a href="/add_one_step_circus_choreograph"> add one step_circus_choreograph</a><a href="/add_one_dance_choreography"> add one dance_choreography</a><a href="/add_one_step_dance_choreography"> add one step_dance_choreography</a><a href="/add_one_begin_sentence"> add one begin_sentence</a><a href="/add_one_nextword"> add one nextword</a><a href="/add_one_choosenextword"> add one choosenextword</a>
