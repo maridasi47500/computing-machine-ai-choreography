@@ -1,4 +1,11 @@
 # computing-machine-ai-choreography
+- usual :
+- quelqu'un doit rentrer un texte
+- parameters : mini-mind avec beaucoup de paramètres
+- load libraries pour scanner un text = nombre libraries = nombre de parametres
+- programme demande des details (signaification des numéros , des lieux, des personnes etc)
+- unusual : 
+- le programme fait une chorégraphie avec images /basée sur ce texte
 choereography in AI
 Projet : AI Prompt as Choreography🎯 Objectif
 
